@@ -4,14 +4,18 @@
     {
         static void Main(string[] args)
         {
-            var circle = new Circle();
-            circle.Area();
-
-            var rectangle = new Rectangle();
-            rectangle.Area();
-
-            var square = new Square();
-            square.Area();
+            List<Geometry> Geo = new List<Geometry>();
+             
+            //adds the shapes to list
+            Geo.Add(new Circle());
+            Geo.Add(new Rectangle());
+            Geo.Add(new Square());
+            
+            //prints out shape from the list
+            foreach (Geometry Shape in Geo) 
+            {
+                Shape.Area(); 
+            }
         }
     }
 }
